@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ManagePackageVersionsCentrally>false</ManagePackageVersionsCentrally>
+    <PackageLicenseExpression></PackageLicenseExpression>
+    <PackageIcon></PackageIcon>
+    <PackageId>Openstead.Client</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Openstead</Authors>
+    <Description>.NET client for Openstead projects</Description>
+    <PackageProjectUrl>https://openstead.tech/docs</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/opensteadhq/openstead-csharp</RepositoryUrl>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Supabase" Version="[8.19.0]" />
+    <None Include="README.md;LICENSE" Pack="true" PackagePath="" />
+  </ItemGroup>
+</Project>
